@@ -1,0 +1,15 @@
+di ioc aop
+javadoc, 공식 문서 공부
+spring - 백기선
+토비의 스프링
+redis, mongodb, jpa 관심 두자
+mysql -> mongodb(nosql, 게시판/sns) -> redis(캐쉬, 채팅)
+
+Docker Network
+
+https://www.reddit.com/r/PostgreSQL/comments/1nl7b4h/suggest_good_and_relevant_resources_to_learn/?tl=ko
+
+
+gitbook
+
+https://learngitbranching.js.org/?locale=ko
